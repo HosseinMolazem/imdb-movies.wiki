@@ -13,5 +13,5 @@
 
 ***
 
-It is responsive on Laptop
-![](https://github.com/HosseinMolazem/imdb-movies/blob/master/src/assets/photo_2023-12-19_15-47-01.jpg)
+# It is responsive on Laptop
+# ![](https://github.com/HosseinMolazem/imdb-movies/blob/master/src/assets/photo_2023-12-19_15-47-01.jpg)
